@@ -1,5 +1,7 @@
 # 🤖 Dasai Mochi (Zann Mochi)
 
+![image alt](https://github.com/zannyukaaa02/Zann-Mochi/blob/main/dasai-1.jpg)
+
 **A Mini Interactive Desktop Robot Powered by Arduino Nano.**
 
 Dasai Mochi adalah project robot mini berbasis Arduino Nano yang terinspirasi dari robot interaktif seperti **DASAI MOCHI** dan Vector Robot.
